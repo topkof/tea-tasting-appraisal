@@ -1,0 +1,1 @@
+export { QualityReport } from './QualityReport';
